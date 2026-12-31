@@ -7,10 +7,6 @@ sites:
     url: https://app.heyclipsie.com
   - name: App services
     url: https://lpfgzsexbiepcaqjlymj.supabase.co/functions/v1/rates
-  - name: Alert test
-    url: https://app.heyclipsie.com/pricing
-    expectedStatusCodes:
-      - 418
 status-website:
   baseUrl: /status
   name: HeyClipsie status
