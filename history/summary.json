@@ -34,23 +34,5 @@
     "timeMonth": 559,
     "timeYear": 559,
     "dailyMinutesDown": {}
-  },
-  {
-    "name": "Alert test",
-    "url": "https://app.heyclipsie.com/pricing",
-    "icon": "https://icons.duckduckgo.com/ip3/app.heyclipsie.com.ico",
-    "slug": "alert-test",
-    "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 61,
-    "timeDay": 61,
-    "timeWeek": 61,
-    "timeMonth": 61,
-    "timeYear": 61,
-    "dailyMinutesDown": {}
   }
 ]
