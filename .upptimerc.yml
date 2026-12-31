@@ -1,0 +1,17 @@
+owner: HeyClipsie
+repo: status
+assignees:
+  - HeyClipsie # so GitHub emails this account when something goes down
+sites:
+  - name: Website
+    url: https://app.heyclipsie.com
+  - name: App services
+    url: https://lpfgzsexbiepcaqjlymj.supabase.co/functions/v1/rates
+status-website:
+  baseUrl: /status
+  name: HeyClipsie status
+  introTitle: "HeyClipsie status"
+  introMessage: "Is HeyClipsie up? Checked automatically."
+  navbar:
+    - title: Status
+      href: /
