@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Website",
+    "url": "https://app.heyclipsie.com",
+    "icon": "https://icons.duckduckgo.com/ip3/app.heyclipsie.com.ico",
+    "slug": "website",
+    "status": "up",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
+    "time": 128,
+    "timeDay": 128,
+    "timeWeek": 128,
+    "timeMonth": 128,
+    "timeYear": 128,
+    "dailyMinutesDown": {}
+  },
+  {
+    "name": "App services",
+    "url": "https://lpfgzsexbiepcaqjlymj.supabase.co/functions/v1/rates",
+    "icon": "https://icons.duckduckgo.com/ip3/lpfgzsexbiepcaqjlymj.supabase.co.ico",
+    "slug": "app-services",
+    "status": "up",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
+    "time": 838,
+    "timeDay": 838,
+    "timeWeek": 838,
+    "timeMonth": 838,
+    "timeYear": 838,
+    "dailyMinutesDown": {}
+  }
+]
